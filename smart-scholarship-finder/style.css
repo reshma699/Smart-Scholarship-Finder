@@ -1,0 +1,65 @@
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg,#FFF3E0,#E3F2FD,#F3E5F5,#E8F5E9);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    margin:0;
+    padding:20px;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.dashboard-container{
+    width:80%;
+    margin:auto;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.65);
+    backdrop-filter:blur(12px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+h1{
+    color:#1E3A8A;
+    text-align:center;
+    font-size:38px;
+}
+
+h2{
+    color:#2563EB;
+}
+
+h3{
+    color:#0F172A;
+}
+
+.scholarship-card{
+    background:white;
+    border-radius:15px;
+    padding:18px;
+    margin:20px 0;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+    transition:0.3s;
+}
+
+.scholarship-card:hover{
+    transform:translateY(-5px);
+}
+
+button{
+    background:linear-gradient(90deg,#2563EB,#7C3AED);
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:linear-gradient(90deg,#1D4ED8,#6D28D9);
+}

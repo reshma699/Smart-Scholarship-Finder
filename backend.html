@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backend Design</title>
+</head>
+<body>
+
+<h1 align="center">Backend Database Design</h1>
+
+<h2>1. Students Table</h2>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Field Name</th>
+<th>Data Type</th>
+</tr>
+
+<tr>
+<td>Student_ID</td>
+<td>INT</td>
+</tr>
+
+<tr>
+<td>Full_Name</td>
+<td>VARCHAR</td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td>VARCHAR</td>
+</tr>
+
+<tr>
+<td>Course</td>
+<td>VARCHAR</td>
+</tr>
+
+<tr>
+<td>State</td>
+<td>VARCHAR</td>
+</tr>
+
+<tr>
+<td>Family_Income</td>
+<td>DECIMAL</td>
+</tr>
+
+</table>
+
+<br>
+
+<h2>2. Scholarships Table</h2>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Field Name</th>
+<th>Data Type</th>
+</tr>
+
+<tr>
+<td>Scholarship_ID</td>
+<td>INT</td>
+</tr>
+
+<tr>
+<td>Scholarship_Name</td>
+<td>VARCHAR</td>
+</tr>
+
+<tr>
+<td>Provider</td>
+<td>VARCHAR</td>
+</tr>
+
+<tr>
+<td>Last_Date</td>
+<td>DATE</td>
+</tr>
+
+<tr>
+<td>Eligibility</td>
+<td>TEXT</td>
+</tr>
+
+</table>
+
+<br>
+
+<h2>3. Applications Table</h2>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Field Name</th>
+<th>Data Type</th>
+</tr>
+
+<tr>
+<td>Application_ID</td>
+<td>INT</td>
+</tr>
+
+<tr>
+<td>Student_ID</td>
+<td>INT</td>
+</tr>
+
+<tr>
+<td>Scholarship_ID</td>
+<td>INT</td>
+</tr>
+
+<tr>
+<td>Status</td>
+<td>VARCHAR</td>
+</tr>
+
+</table>
+
+<br>
+
+<h2>4. Saved Scholarships Table</h2>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Field Name</th>
+<th>Data Type</th>
+</tr>
+
+<tr>
+<td>Save_ID</td>
+<td>INT</td>
+</tr>
+
+<tr>
+<td>Student_ID</td>
+<td>INT</td>
+</tr>
+
+<tr>
+<td>Scholarship_ID</td>
+<td>INT</td>
+</tr>
+
+</table>
+
+</body>
+</html>
